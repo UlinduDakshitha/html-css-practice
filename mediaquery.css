@@ -1,0 +1,26 @@
+ .mq{
+    background-color: red;
+    color: white;
+ }
+
+ @media only screen and (min-width: 400px) and (max-width: 600px) {
+    .mq{
+        background-color: blue;   
+        /* display: none;             */
+        color: white;
+    }
+ }
+
+ .btn{
+
+    width: 400px; 
+    height: 100px;
+    border-color:red;
+    border-radius: 10px;
+     
+ }
+ @media only screen and (min-width: 400px) and (max-width: 600px){
+    .btn{
+         background-color: red;
+    }
+ }

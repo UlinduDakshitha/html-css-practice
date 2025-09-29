@@ -1,0 +1,18 @@
+.btn{
+    background-color: greenyellow;
+    width: 200px;
+    height: 30px;
+    border:none
+    border-radius:10px;
+    color:white;
+}
+
+.btn-hover{
+    background-color: blue;
+    width: 300px;
+    height: 40px;
+    border-radius: 20px;
+    color: black;
+    transition-duration: 2s;
+    cursor: pointer;
+}

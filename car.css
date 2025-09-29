@@ -1,0 +1,118 @@
+body{
+    margin: 0;
+    padding: 0;  
+    overflow: hidden;
+}
+.container{display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+ .sky{
+    width: 100%;
+    height: 100vh;
+    position: absolute;
+    z-index: -1;
+      
+ } 
+
+.city{
+    width: 200%;
+    height:50vh;
+    position: absolute;
+    z-index: -1;
+     bottom: 35%;
+      animation-name: riverse;
+    animation-duration: 5s;
+    animation-iteration-count: infinite;  
+ }
+
+ .road1{
+    width: 200%;
+    height: 200px;
+    position: absolute;
+    z-index: -1;
+     margin-top: 350px;
+      animation-name: riverse;
+    animation-duration: 5s;
+    animation-iteration-count: infinite;  
+ }
+
+.road2{
+    width: 200%;
+    height: 200px;
+    position: absolute;
+    z-index: -1;
+     margin-top: 495px;
+      animation-name: riverse;
+    animation-duration: 5s;
+    animation-iteration-count: infinite;  
+ }
+    @keyframes riverse{
+        from{left: 0%;}
+        to{left: -100%;}
+    }
+ 
+.carsection{
+        display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    position: absolute;
+    width: 60vh;
+    height: 70%;
+}
+
+ .car{
+    position: absolute;
+    justify-content: center;
+    top: 50%;
+    height: auto;
+    width: 60vh;
+    }
+ .wheel1{
+       position: absolute;
+    height: 11vh;
+    top: 68%;
+    left: 70%;
+      animation-name: rotate;
+    animation-duration: 5s;
+    animation-iteration-count: infinite;     
+ }
+    @keyframes rotate {
+        from{transform: rotate(0deg);}
+        to{transform: rotate(360deg);}
+    }
+
+ .wheel2{
+        position: absolute;
+    height: 11vh;
+    top: 68%;
+    left: 8.7%;
+    animation-name: rotate;
+    animation-duration: 5s;
+    animation-iteration-count: infinite; 
+ }
+
+ @media only screen and (max-width: 400px) {
+    .carsection{
+        max-width: 300px;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .car{
+        width: 50vh;
+    }
+
+    .wheel{
+        left: 70%;
+
+    }
+    .wheel2{
+        left: 8%;
+        
+    }
+}
+
+ 
+        
